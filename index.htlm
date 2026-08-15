@@ -1,1 +1,97 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cửa Hàng Nước Giải Khát</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font chữ đẹp từ Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome cho icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
 
+    <!-- Header / Banner quán -->
+    <header class="header">
+        <div class="logo">
+            <i class="fa-solid fa-glass-water"></i> 
+            <h1>Nước Ngon Mát Lạnh</h1>
+        </div>
+        <p class="slogan">Giải nhiệt sảng khoái - Tươi mát mỗi ngày!</p>
+    </header>
+
+    <!-- Menu Section -->
+    <main class="container">
+        <h2><i class="fa-solid fa-book-open"></i> Thực Đơn Hôm Nay</h2>
+        
+        <div class="menu-grid">
+            <!-- Món 1 -->
+            <div class="menu-item">
+                <div class="item-img" style="background-image: url('https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=500&q=80');"></div>
+                <div class="item-info">
+                    <h3>Trà Sữa Trân Châu Đường Đen</h3>
+                    <p class="desc">Trà đậm vị, trân châu dai giòn kết hợp sữa tươi thơm béo.</p>
+                    <div class="price-action">
+                        <span class="price">25.000đ</span>
+                        <a href="tel:0123456789" class="order-btn"><i class="fa-solid fa-phone"></i> Đặt Ngay</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Món 2 -->
+            <div class="menu-item">
+                <div class="item-img" style="background-image: url('https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=500&q=80');"></div>
+                <div class="item-info">
+                    <h3>Trà Đào Cam Sả</h3>
+                    <p class="desc">Thanh mát giải khát với cam tươi, sả thơm và đào miếng giòn ngọt.</p>
+                    <div class="price-action">
+                        <span class="price">22.000đ</span>
+                        <a href="tel:0123456789" class="order-btn"><i class="fa-solid fa-phone"></i> Đặt Ngay</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Món 3 -->
+            <div class="menu-item">
+                <div class="item-img" style="background-image: url('https://images.unsplash.com/photo-1536935338788-846bb9981813?auto=format&fit=crop&w=500&q=80');"></div>
+                <div class="item-info">
+                    <h3>Nước Ép Cam Tươi Nguyên Chất</h3>
+                    <p class="desc">100% cam tươi vắt nguyên chất giàu vitamin C, tốt cho sức khỏe.</p>
+                    <div class="price-action">
+                        <span class="price">30.000đ</span>
+                        <a href="tel:0123456789" class="order-btn"><i class="fa-solid fa-phone"></i> Đặt Ngay</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Món 4 -->
+            <div class="menu-item">
+                <div class="item-img" style="background-image: url('https://images.unsplash.com/photo-1621263764928-df1444c5e859?auto=format&fit=crop&w=500&q=80');"></div>
+                <div class="item-info">
+                    <h3>Soda Blue Ocean (Việt Quất)</h3>
+                    <p class="desc">Sảng khoái cực độ với vị việt quất kết hợp soda sủi bọt mát lạnh.</p>
+                    <div class="price-action">
+                        <span class="price">20.000đ</span>
+                        <a href="tel:0123456789" class="order-btn"><i class="fa-solid fa-phone"></i> Đặt Ngay</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer / Thông tin liên hệ -->
+    <footer class="footer">
+        <div class="footer-content">
+            <h3><i class="fa-solid fa-store"></i> Cửa Hàng Nước Ngon</h3>
+            <p><i class="fa-solid fa-location-dot"></i> Địa chỉ: Phường 8, TP. Cà Mau</p>
+            <p><i class="fa-solid fa-phone-volume"></i> Hotline: 0123.456.789</p>
+            <p><i class="fa-regular fa-clock"></i> Giờ mở cửa: 08:00 - 22:00 mỗi ngày</p>
+        </div>
+        <div class="copyright">
+            &copy; 2026 Designed for Perfect Launch. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
